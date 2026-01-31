@@ -1,0 +1,19 @@
+C:\test1\Pos Store\Pos Store\bin\Debug\Pos Store.exe.config
+C:\test1\Pos Store\Pos Store\bin\Debug\Pos Store.exe
+C:\test1\Pos Store\Pos Store\bin\Debug\Pos Store.pdb
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos Store.csproj.AssemblyReference.cache
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Form1.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Properties.Resources.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos Store.csproj.GenerateResource.cache
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos Store.csproj.CoreCompileInputs.cache
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos Store.exe
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos Store.pdb
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.frmMain.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Product.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Sale.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Dashboard.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Parches.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.Report.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos Store.exe.config
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.PurchaseDetails.resources
+C:\test1\Pos Store\Pos Store\obj\Debug\Pos_Store.SalesDetails.resources
